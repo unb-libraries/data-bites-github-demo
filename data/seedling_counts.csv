@@ -1,0 +1,13 @@
+plot_id,survey_date,species,seedling_count,observer
+P01,2026-06-08,balsam fir,38,AB
+P01,2026-06-08,red maple,0,AB
+P02,2026-06-08,balsam fir,44,AB
+P02,2026-06-08,red maple,9,AB
+P03,2026-06-09,balsam fir,410,CD
+P03,2026-06-09,red maple,15,CD
+P04,2026-06-09,balsam fir,35,CD
+P04,2026-06-09,red maple,0,CD
+P05,2026-06-10,balsam fir,47,AB
+P05,2026-06-10,red maple,12,AB
+P06,2026-06-10,balsam fir,39,CD
+P06,2026-06-10,red maple,12,CD
