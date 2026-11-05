@@ -1,4 +1,4 @@
-"""Print the mean seedling count per occupied plot for each species."""
+"""Print the mean seedling count per surveyed plot for each species."""
 
 import csv
 from collections import defaultdict
@@ -25,7 +25,7 @@ def main():
     counts = load_counts(DATA_FILE)
     print(f"{'species':<12} {'plots':>5} {'mean':>7}")
     for species in sorted(counts):
-        values = [value for value in counts[species] if value > 0]
+        values = counts[species]
         print(f"{species:<12} {len(values):>5} {mean(values):>7.1f}")
 
 
