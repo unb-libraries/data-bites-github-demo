@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this example, please cite it as below."
+title: "Seedling Survey Demo"
+type: dataset
+authors:
+  - name: "UNB Libraries"
+repository-code: "https://github.com/unb-libraries/data-bites-github-demo"
+abstract: >-
+  Synthetic seedling count data, a codebook and a summary script, used to teach
+  GitHub basics to researchers.
+license: MIT
+date-released: "2026-11-23"
