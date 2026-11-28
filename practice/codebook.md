@@ -6,4 +6,4 @@
 | `species` | Common species name |
 | `seedling_count` | Number of seedlings observed |
 
-All six plots were surveyed. The data are synthetic.
+All three plots were surveyed. The data are synthetic.
